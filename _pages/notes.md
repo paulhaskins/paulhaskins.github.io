@@ -202,10 +202,27 @@ sitemap: false
   <div class="notes-group">
     <h2>qfsg/</h2>
     <ul class="notes-list">
+      <li><a href="{{ '/assets/pdf/notes/qfsg/cft/hw/1/t.pdf' | relative_url }}" target="_blank" rel="noopener">cft/hw/1</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/cft/hw/2/t.pdf' | relative_url }}" target="_blank" rel="noopener">cft/hw/2</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/cft/hw/3/t.pdf' | relative_url }}" target="_blank" rel="noopener">cft/hw/3</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/cft/hw/4/t.pdf' | relative_url }}" target="_blank" rel="noopener">cft/hw/4</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/cft/hw/5/t.pdf' | relative_url }}" target="_blank" rel="noopener">cft/hw/5</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/cft/hw/6/t.pdf' | relative_url }}" target="_blank" rel="noopener">cft/hw/6</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/cft/hw/7/t.pdf' | relative_url }}" target="_blank" rel="noopener">cft/hw/7</a></li>
       <li><a href="{{ '/assets/pdf/notes/qfsg/cft/t.pdf' | relative_url }}" target="_blank" rel="noopener">cft</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/lft/hw/1/t.pdf' | relative_url }}" target="_blank" rel="noopener">lft/hw/1</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/lft/hw/2/t.pdf' | relative_url }}" target="_blank" rel="noopener">lft/hw/2</a></li>
       <li><a href="{{ '/assets/pdf/notes/qfsg/m/hw/1/t.pdf' | relative_url }}" target="_blank" rel="noopener">m/hw/1</a></li>
       <li><a href="{{ '/assets/pdf/notes/qfsg/m/hw/2/t.pdf' | relative_url }}" target="_blank" rel="noopener">m/hw/2</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/m/hw/3/t.pdf' | relative_url }}" target="_blank" rel="noopener">m/hw/3</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/m/hw/4/t.pdf' | relative_url }}" target="_blank" rel="noopener">m/hw/4</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/m/hw/5/t.pdf' | relative_url }}" target="_blank" rel="noopener">m/hw/5</a></li>
       <li><a href="{{ '/assets/pdf/notes/qfsg/m/t.pdf' | relative_url }}" target="_blank" rel="noopener">m</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/m/tut/1/t.pdf' | relative_url }}" target="_blank" rel="noopener">m/tut/1</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/m/tut/2/t.pdf' | relative_url }}" target="_blank" rel="noopener">m/tut/2</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/reading/AMPP/t.pdf' | relative_url }}" target="_blank" rel="noopener">reading/AMPP</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/reading/bundles/t.pdf' | relative_url }}" target="_blank" rel="noopener">reading/bundles</a></li>
+      <li><a href="{{ '/assets/pdf/notes/qfsg/reading/t.pdf' | relative_url }}" target="_blank" rel="noopener">reading</a></li>
     </ul>
   </div>
   <!-- QFSG_AUTO_END -->
